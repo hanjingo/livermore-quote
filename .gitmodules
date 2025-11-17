@@ -1,0 +1,12 @@
+[submodule "3rd/livermore-connector-tx"]
+	path = 3rd/livermore-connector-tx
+	url = git@github.com:hanjingo/livermore-connector-tx.git
+	branch = main
+[submodule "3rd/livermore-connector-ctp"]
+	path = 3rd/livermore-connector-ctp
+	url = git@github.com:hanjingo/livermore-connector-ctp.git
+	branch = main
+[submodule "3rd/livermore-connector-xtp"]
+	path = 3rd/livermore-connector-xtp
+	url = git@github.com:hanjingo/livermore-connector-xtp.git
+	branch = main
